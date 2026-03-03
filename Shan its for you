@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shan ❤️</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #ff758c, #ff7eb3);
+        text-align: center;
+        padding: 40px;
+        color: #333;
+    }
+    .box {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        max-width: 520px;
+        margin: auto;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        transition: 0.5s;
+    }
+    button {
+        background-color: #ff4b5c;
+        border: none;
+        padding: 12px 22px;
+        margin-top: 20px;
+        color: white;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: #e63e4d;
+    }
+</style>
+</head>
+<body>
+
+<div class="box" id="content">
+    <h2>❤️ Terms & Conditions of Love ❤️</h2>
+    <p>Dear Shan, before proceeding you must agree to the following conditions:</p>
+    <p>
+    1. Accept unlimited hugs from Ab 🤗<br>
+    2. Daily good morning & good night texts 💕<br>
+    3. Laugh at Ab’s silly jokes (even the bad ones 😌)<br>
+    4. Continue making lifetime memories together 💫<br>
+    5. Promise to stay cute forever 😍
+    </p>
+    <button onclick="stepTwo()">I Agree 💖</button>
+</div>
+
+<script>
+function stepTwo() {
+    document.getElementById("content").innerHTML = `
+        <h2>Step 2: Memory Lane 💭</h2>
+        <p>
+        It's been 8 beautiful months since we started seeing each other...<br><br>
+        I still remember the first time we met. 
+        We clicked instantly, like we were meant to find each other.<br><br>
+        The jokes, the laughs, the way every time we meet 
+        we create new memories that feel like they’ll last a lifetime… 💫<br><br>
+        Are you ready for the next chapter with Ab?
+        </p>
+        <button onclick="finalStep()">Yes, Tell Me More ❤️</button>
+    `;
+}
+
+function finalStep() {
+    document.getElementById("content").innerHTML = `
+        <h2>💍 Official Proposal 💍</h2>
+        <p>
+        Shan,<br><br>
+        In just 8 months, you have become my peace, my happiness, and my favorite person.<br><br>
+        From that first moment we met and instantly connected,
+        I knew there was something special about you.<br><br>
+        Every laugh we share, every joke, every time we meet —
+        we create memories that I want to keep for a lifetime.<br><br>
+        I promise to always stand by you, support your dreams,
+        protect your heart, and love you more with each passing day.<br><br>
+        So here I am, with all my heart asking you…<br><br>
+        <strong>Shan, will you be mine forever? ❤️💍</strong><br><br>
+        – Ab
+        </p>
+    `;
+}
+</script>
+
+</body>
+</html>
